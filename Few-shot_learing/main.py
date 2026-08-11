@@ -110,7 +110,7 @@ parser.add_argument('--fewshot_sampling', type=str, default='uniform_blocks',
                     help='Training-window selection for percent < 100.')
 parser.add_argument('--fewshot_blocks', type=int, default=4,
                     help='Number of uniformly spaced contiguous training-window blocks.')
-parser.add_argument('--fewshot_budget_mode', type=str, default='current_windows',
+parser.add_argument('--fewshot_budget_mode', type=str, default='exact_windows',
                     choices=['current_windows', 'exact_windows'],
                     help='Preserve legacy sample count or use an exact percentage of valid windows.')
 parser.add_argument('--scaler_scope', type=str, default='full_train',

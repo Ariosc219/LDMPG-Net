@@ -1,0 +1,45 @@
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+*.pem
+*.key
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets and local model caches
+datasets/
+local_gpt2/
+gpt2/
+
+# Experiment outputs and checkpoints
+m4_results/
+results/
+runs/
+logs/
+wandb/
+checkpoints/
+strategy_backups/
+* backup/
+*.pt
+*.pth
+*.ckpt
+*.onnx
